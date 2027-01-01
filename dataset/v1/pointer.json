@@ -1,7 +1,7 @@
 {
-  "version": 20261201,
-  "url": "https://github.com/neonowlapps/WheelRestData/releases/download/data-20261201/cycle_parking-20261201.sqlite.gz",
-  "bytes": 2281928,
-  "sha256": "208509cae3ddd5e4d1f4a31712a7466c2adadd8682d6f26b0ea49dc77a38b480",
-  "rows": 62421
+  "version": 20261231,
+  "url": "https://github.com/neonowlapps/WheelRestData/releases/download/data-20261231/cycle_parking-20261231.sqlite.gz",
+  "bytes": 2293464,
+  "sha256": "db7cb840ff7c33e83c353203f228693231e5536704bf73357e1e08316cc68f30",
+  "rows": 62677
 }

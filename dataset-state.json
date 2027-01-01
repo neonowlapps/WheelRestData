@@ -1,15 +1,14 @@
 {
-  "version": 20261201,
-  "rows": 62421,
+  "version": 20261231,
+  "rows": 62677,
   "regions": {
-    "scotland": 6551,
-    "north-england": 6564,
-    "midlands": 5944,
-    "london-southeast": 29850,
-    "southwest-england": 5591,
-    "wales": 2367,
-    "ireland-ni": 4063
+    "scotland": 6586,
+    "north-england": 6610,
+    "midlands": 5970,
+    "london-southeast": 29937,
+    "southwest-england": 5614,
+    "wales": 2384,
+    "ireland-ni": 4080
   },
-  "lastRunAt": "2026-12-03T03:37:15Z",
-  "lastRunStatus": "success"
+  "lastRunAt": "2027-01-01T12:11:22Z"
 }
