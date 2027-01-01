@@ -10,5 +10,6 @@
     "wales": 2384,
     "ireland-ni": 4080
   },
-  "lastRunAt": "2027-01-01T12:11:22Z"
+  "lastRunAt": "2027-01-01T12:11:30Z",
+  "lastRunStatus": "success"
 }
